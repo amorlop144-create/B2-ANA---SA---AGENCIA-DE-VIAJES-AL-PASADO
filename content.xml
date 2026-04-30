@@ -1,0 +1,1205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260430194116SYME7V</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202604301941160YB4X4</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SITUACIÓN DE APRENDIZAJE - AGENCIA DE VIAJES AL PASADO</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>1º DE LA ESO </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>ANA ISABEL MORÓN LÓPEZ</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>El alumnado asumirá el rol de agentes de viajes especializados en &quot;turismo histórico&quot;. Su misión es diseñar un tríptico digital publicitario que promocione un viaje a Hispania. Para ello, deberán investigar el patrimonio, la sociedad, la economía y la arquitectura de estos periodos, sintetizando la información en un producto atractivo, riguroso y que respete los derechos de autor. El proyecto culmina con una &quot;Feria de Turismo&quot; donde expondrán sus productos usando la Pizarra Digital.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - non commercial - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-nc-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777567953933</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-molq2bbi-h42ed1v4y</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>INTRODUCCIÓN</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INTRODUCCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INTRODUCCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>INTRODUCCIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-molq2bbi-h42ed1v4y</odePageId>
+      <odeBlockId>block-1776940458247-48u6frslr</odeBlockId>
+      <blockName>INTRODUCCIÓN SA</blockName>
+      <iconName>diary</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-molq2bbi-h42ed1v4y</odePageId>
+          <odeBlockId>block-1776940458247-48u6frslr</odeBlockId>
+          <odeIdeviceId>idevice-1776940458242-o4zubdbqv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Contexto: </strong>Materia de Geografía e Historia de 1º de ESO.</p>
+<figure class="exe-figure position-center" style="width: 1408px;"><img src="{{context_path}}/content/resources/IMAGEN INTROCTORIA AGENCIA DE VIAJES AL PASADO.png" title="IMAGEN INTRODUCTORIA AGENCIA DE VIAJES AL PASADO" width="1408" height="768" alt="Imagen creada mediante IA (Gemini) para que los alumnos tengan una referencia y una guía de lo que se tratará en la SA" />
+<figcaption class="figcaption"><span class="title"><em>Imagen creada mediante Inteligencia Artificial (Gemini) para ilustrar la SA</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-NC</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p style="text-align: right;"><br /></p>
+<p style="text-align: center;"><strong>"Viajando a través de la Historia"</strong></p>
+<p><strong>Centro de interés:</strong> Las civilizaciones de la Antigüedad y el patrimonio histórico.</p>
+<p><strong>Curso: </strong>1º de Educación Secundaria Obligatoria (ESO).</p>
+<p><strong>Materia principal: </strong>Geografía e Historia.</p>
+<p><strong>Idioma: </strong>Castellano.</p>
+<p><strong>1. Justificación y Contextualización</strong></p>
+<p><br />Esta Situación de Aprendizaje (SdA) utiliza la metodología de Aprendizaje Basado en Proyectos (ABP) para conectar los saberes básicos de la Edad Antigua con la competencia digital docente y discente. En un entorno donde el alumnado consume información masiva, este proyecto fomenta la curación de contenidos y el uso crítico de las redes, transformando al alumno de consumidor pasivo a creador de contenido digital ético y responsable.</p>
+<p><strong>2. Descripción General de la Actividad</strong></p>
+<p><br />El alumnado se organiza en agencias de viajes encargadas de promocionar destinos históricos (Roma o Civilizaciones Prehispánicas). Deberán investigar utilizando fuentes fiables preseleccionadas por el docente, seleccionar recursos multimedia respetando los derechos de autor y diseñar un tríptico publicitario digital en Canva. El proyecto culmina con una "Feria de Turismo Histórico" donde defenderán sus propuestas.</p>
+<p><strong>3. Posibles Materias Implicadas</strong></p>
+<p><br />Geografía e Historia: Contenidos de civilizaciones, sociedad y legado cultural.</p>
+<p>Lengua Castellana: Expresión escrita (textos publicitarios) y oral (exposición).</p>
+<p>Digitalización: Uso de herramientas de diseño y seguridad en internet.</p>
+<p><strong>4. Temporalización</strong></p>
+<p><br />El proyecto se desarrolla en 8 sesiones distribuidas de la siguiente manera:</p>
+<p><em>Sesión 1:</em> Lanzamiento y roles de equipo.</p>
+<p><em>Sesiones 2-3: </em>Investigación y curación de contenidos (Symbaloo).</p>
+<p><em>Sesión 4: </em>Taller de derechos de autor y licencias.</p>
+<p><em>Sesiones 5-6:</em> Diseño y maquetación en Canva.</p>
+<p><em>Sesión 7: </em>Exposición oral (Feria de Turismo).</p>
+<p><em>Sesión 8: </em>Evaluación y reflexión final.</p>
+<p><strong>5. Enfoque DUA (Atención a la Diversidad)</strong><br />Se han aplicado los principios del Diseño Universal para el Aprendizaje mediante el uso de plantillas de apoyo (andamiaje), diversos formatos de información (visual, auditivo y textual) y la flexibilidad en los agrupamientos, garantizando la inclusión de todo el alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776940458242-o4zubdbqv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Contexto: </strong>Materia de Geografía e Historia de 1º de ESO.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 1408px;\"><img src=\"{{context_path}}/content/resources/IMAGEN INTROCTORIA AGENCIA DE VIAJES AL PASADO.png\" title=\"IMAGEN INTRODUCTORIA AGENCIA DE VIAJES AL PASADO\" width=\"1408\" height=\"768\" alt=\"Imagen creada mediante IA (Gemini) para que los alumnos tengan una referencia y una guía de lo que se tratará en la SA\" />\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Imagen creada mediante Inteligencia Artificial (Gemini) para ilustrar la SA</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-NC</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p style=\"text-align: right;\"><br /></p>\n<p style=\"text-align: center;\"><strong>\"Viajando a través de la Historia\"</strong></p>\n<p><strong>Centro de interés:</strong> Las civilizaciones de la Antigüedad y el patrimonio histórico.</p>\n<p><strong>Curso: </strong>1º de Educación Secundaria Obligatoria (ESO).</p>\n<p><strong>Materia principal: </strong>Geografía e Historia.</p>\n<p><strong>Idioma: </strong>Castellano.</p>\n<p><strong>1. Justificación y Contextualización</strong></p>\n<p><br />Esta Situación de Aprendizaje (SdA) utiliza la metodología de Aprendizaje Basado en Proyectos (ABP) para conectar los saberes básicos de la Edad Antigua con la competencia digital docente y discente. En un entorno donde el alumnado consume información masiva, este proyecto fomenta la curación de contenidos y el uso crítico de las redes, transformando al alumno de consumidor pasivo a creador de contenido digital ético y responsable.</p>\n<p><strong>2. Descripción General de la Actividad</strong></p>\n<p><br />El alumnado se organiza en agencias de viajes encargadas de promocionar destinos históricos (Roma o Civilizaciones Prehispánicas). Deberán investigar utilizando fuentes fiables preseleccionadas por el docente, seleccionar recursos multimedia respetando los derechos de autor y diseñar un tríptico publicitario digital en Canva. El proyecto culmina con una \"Feria de Turismo Histórico\" donde defenderán sus propuestas.</p>\n<p><strong>3. Posibles Materias Implicadas</strong></p>\n<p><br />Geografía e Historia: Contenidos de civilizaciones, sociedad y legado cultural.</p>\n<p>Lengua Castellana: Expresión escrita (textos publicitarios) y oral (exposición).</p>\n<p>Digitalización: Uso de herramientas de diseño y seguridad en internet.</p>\n<p><strong>4. Temporalización</strong></p>\n<p><br />El proyecto se desarrolla en 8 sesiones distribuidas de la siguiente manera:</p>\n<p><em>Sesión 1:</em> Lanzamiento y roles de equipo.</p>\n<p><em>Sesiones 2-3: </em>Investigación y curación de contenidos (Symbaloo).</p>\n<p><em>Sesión 4: </em>Taller de derechos de autor y licencias.</p>\n<p><em>Sesiones 5-6:</em> Diseño y maquetación en Canva.</p>\n<p><em>Sesión 7: </em>Exposición oral (Feria de Turismo).</p>\n<p><em>Sesión 8: </em>Evaluación y reflexión final.</p>\n<p><strong>5. Enfoque DUA (Atención a la Diversidad)</strong><br />Se han aplicado los principios del Diseño Universal para el Aprendizaje mediante el uso de plantillas de apoyo (andamiaje), diversos formatos de información (visual, auditivo y textual) y la flexibilidad en los agrupamientos, garantizando la inclusión de todo el alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-molq2bbk-o5nb74i1p</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-molq2bbk-o5nb74i1p</odePageId>
+      <odeBlockId>block-1776941805943-0kw9kdyu6</odeBlockId>
+      <blockName>GUÍA DIDÁCTICA</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-molq2bbk-o5nb74i1p</odePageId>
+          <odeBlockId>block-1776941805943-0kw9kdyu6</odeBlockId>
+          <odeIdeviceId>idevice-1776941805940-lzs4uhs3u</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 1117px;"><img src="{{context_path}}/content/resources/tabla resumen SA Agencia de viajes.png" title="TABLA CRITERIOS DE EVALUACIÓN Y ACTIVIDADES" width="1117" height="700" alt="imagen que detalla en una tabla los criterios de evaluación asociados a las actividades evaluables de la SA" />
+<figcaption class="figcaption"><span class="title"><em>Captura de pantalla que muestra la tabla de criterios de evaluación y actividades</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-NC</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p>La siguiente tabla detalla la secuencia de aprendizaje diseñada para el proyecto de la Agencia de Viajes "Viajes al Pasado", estableciendo una conexión directa entre las tareas prácticas y los criterios de evaluación del currículo. Esta planificación no solo organiza la progresión de los contenidos sobre los pueblos prerromanos y la Hispania romana, sino que también especifica los tipos de agrupamiento, la gestión del tiempo y las herramientas digitales clave para el desarrollo de la competencia digital del alumnado. De este modo, se garantiza una evaluación transparente y alineada con los objetivos de aprendizaje de 1º de ESO.</p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776941805940-lzs4uhs3u","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 1117px;\"><img src=\"{{context_path}}/content/resources/tabla resumen SA Agencia de viajes.png\" title=\"TABLA CRITERIOS DE EVALUACIÓN Y ACTIVIDADES\" width=\"1117\" height=\"700\" alt=\"imagen que detalla en una tabla los criterios de evaluación asociados a las actividades evaluables de la SA\" />\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Captura de pantalla que muestra la tabla de criterios de evaluación y actividades</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-NC</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p>La siguiente tabla detalla la secuencia de aprendizaje diseñada para el proyecto de la Agencia de Viajes \"Viajes al Pasado\", estableciendo una conexión directa entre las tareas prácticas y los criterios de evaluación del currículo. Esta planificación no solo organiza la progresión de los contenidos sobre los pueblos prerromanos y la Hispania romana, sino que también especifica los tipos de agrupamiento, la gestión del tiempo y las herramientas digitales clave para el desarrollo de la competencia digital del alumnado. De este modo, se garantiza una evaluación transparente y alineada con los objetivos de aprendizaje de 1º de ESO.</p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-molq2bbk-o5nb74i1p</odePageId>
+      <odeBlockId>block-1777548314359-qlqy5ptid</odeBlockId>
+      <blockName>ENLACE TABLA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-molq2bbk-o5nb74i1p</odePageId>
+          <odeBlockId>block-1777548314359-qlqy5ptid</odeBlockId>
+          <odeIdeviceId>idevice-1777548314358-dfm7gn9fv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/1D-DaFvNthmx3kwGjm2eKe21GtTck2wnMIkxnnNWg_Qk/edit?tab=t.0#heading=h.v3kpl8zcktok">https://docs.google.com/document/d/1D-DaFvNthmx3kwGjm2eKe21GtTck2wnMIkxnnNWg_Qk/edit?tab=t.0#heading=h.v3kpl8zcktok</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777548314358-dfm7gn9fv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/1D-DaFvNthmx3kwGjm2eKe21GtTck2wnMIkxnnNWg_Qk/edit?tab=t.0#heading=h.v3kpl8zcktok\">https://docs.google.com/document/d/1D-DaFvNthmx3kwGjm2eKe21GtTck2wnMIkxnnNWg_Qk/edit?tab=t.0#heading=h.v3kpl8zcktok</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-molq2bbl-kjuup0jvv</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PROTECCIÓN DE DATOS Y DERECHOS DIGITALES</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROTECCIÓN DE DATOS Y DERECHOS DIGITALES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROTECCIÓN DE DATOS Y DERECHOS DIGITALES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-molq2bbl-kjuup0jvv</odePageId>
+      <odeBlockId>block-1777477979457-euqeitr6a</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-molq2bbl-kjuup0jvv</odePageId>
+          <odeBlockId>block-1777477979457-euqeitr6a</odeBlockId>
+          <odeIdeviceId>idevice-1777477979453-ee1p1ylkp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La presente propuesta didáctica se enmarca en el desarrollo de la Competencia 4.3 (Protección de datos personales, privacidad, seguridad y bienestar) y la Competencia 1.4 (Uso ético y responsable de la propiedad intelectual) del Marco de Referencia de la Competencia Digital Docente.</p>
+<p>A continuación, se sintetizan los pilares conceptuales que articulan esta secuencia de aprendizaje:</p>
+<p><strong>I. Gestión de la Identidad Digital y Seguridad Proactiva</strong><br />El objetivo es que el alumnado trascienda el uso instrumental y desarrolle una conciencia crítica sobre su yo digital. Esto implica:</p>
+<p>Salvaguarda de Datos Sensibles: Implementación de protocolos de seguridad en la gestión de credenciales y protección de información identificativa.</p>
+<p>Privacidad por Diseño: Fomento de la revisión sistemática de la configuración de privacidad en entornos virtuales de aprendizaje y redes sociales.</p>
+<p>Resiliencia y Bienestar: Reconocimiento del Derecho a la Desconexión Digital como un factor determinante para el equilibrio socioemocional y la salud física.</p>
+<p><strong> II. Responsabilidad Ética y Netiqueta</strong><br />La interacción en red se aborda desde una perspectiva de cultura democrática:</p>
+<p>Huella Digital Permanente: Análisis del impacto a largo plazo de la trazabilidad de nuestras acciones en la red y su repercusión en la reputación online.</p>
+<p>Garantías Jurídicas: Introducción al Derecho al Olvido, capacitando al discente para ejercer el control sobre información inexacta o perjudicial.</p>
+<p><strong>III. Alfabetización Mediática y Propiedad Intelectual</strong><br />En un escenario de prosumidores (productores y consumidores), es imperativo el rigor en la autoría:</p>
+<p>Integridad Académica: Desarticulación de la cultura del "copiar y pegar" mediante la correcta citación y atribución de fuentes.</p>
+<p>Dominio de Licencias Abiertas: Comprensión técnica de los metadatos y condiciones de las licencias Creative Commons, distinguiendo las restricciones de uso comercial (NC), atribución (BY) y replicación bajo condiciones idénticas (SA).</p>
+<p><strong>IV. Neutralidad de la Red y Acceso Democrático</strong><br />Se promueve la visión de internet como un bien común, donde el Acceso Universal y la Neutralidad garantizan que el flujo de información sea equitativo y libre de sesgos por intereses económicos o filtrados algorítmicos.</p>
+<figure class="exe-figure position-center" style="width: 500px;"><img src="{{context_path}}/content/resources/imagen infografía huella digital.png" title="INFOGRAFÍA HUELLA DIGITAL" width="500" height="1205" alt=""Infografía sobre identidad, derechos y seguridad en la red"." style="border-style: solid;" />
+<figcaption class="figcaption"><span class="title"><em>Imagen de elaboración propia creada con canva</em></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777477979453-ee1p1ylkp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La presente propuesta didáctica se enmarca en el desarrollo de la Competencia 4.3 (Protección de datos personales, privacidad, seguridad y bienestar) y la Competencia 1.4 (Uso ético y responsable de la propiedad intelectual) del Marco de Referencia de la Competencia Digital Docente.</p>\n<p>A continuación, se sintetizan los pilares conceptuales que articulan esta secuencia de aprendizaje:</p>\n<p><strong>I. Gestión de la Identidad Digital y Seguridad Proactiva</strong><br />El objetivo es que el alumnado trascienda el uso instrumental y desarrolle una conciencia crítica sobre su yo digital. Esto implica:</p>\n<p>Salvaguarda de Datos Sensibles: Implementación de protocolos de seguridad en la gestión de credenciales y protección de información identificativa.</p>\n<p>Privacidad por Diseño: Fomento de la revisión sistemática de la configuración de privacidad en entornos virtuales de aprendizaje y redes sociales.</p>\n<p>Resiliencia y Bienestar: Reconocimiento del Derecho a la Desconexión Digital como un factor determinante para el equilibrio socioemocional y la salud física.</p>\n<p><strong> II. Responsabilidad Ética y Netiqueta</strong><br />La interacción en red se aborda desde una perspectiva de cultura democrática:</p>\n<p>Huella Digital Permanente: Análisis del impacto a largo plazo de la trazabilidad de nuestras acciones en la red y su repercusión en la reputación online.</p>\n<p>Garantías Jurídicas: Introducción al Derecho al Olvido, capacitando al discente para ejercer el control sobre información inexacta o perjudicial.</p>\n<p><strong>III. Alfabetización Mediática y Propiedad Intelectual</strong><br />En un escenario de prosumidores (productores y consumidores), es imperativo el rigor en la autoría:</p>\n<p>Integridad Académica: Desarticulación de la cultura del \"copiar y pegar\" mediante la correcta citación y atribución de fuentes.</p>\n<p>Dominio de Licencias Abiertas: Comprensión técnica de los metadatos y condiciones de las licencias Creative Commons, distinguiendo las restricciones de uso comercial (NC), atribución (BY) y replicación bajo condiciones idénticas (SA).</p>\n<p><strong>IV. Neutralidad de la Red y Acceso Democrático</strong><br />Se promueve la visión de internet como un bien común, donde el Acceso Universal y la Neutralidad garantizan que el flujo de información sea equitativo y libre de sesgos por intereses económicos o filtrados algorítmicos.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 500px;\"><img src=\"{{context_path}}/content/resources/imagen infografía huella digital.png\" title=\"INFOGRAFÍA HUELLA DIGITAL\" width=\"500\" height=\"1205\" alt=\"\"Infografía sobre identidad, derechos y seguridad en la red\".\" style=\"border-style: solid;\" />\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Imagen de elaboración propia creada con canva</em></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-molq2bbm-p6z0x3fsu</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>TEMPORALIZACIÓN</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TEMPORALIZACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TEMPORALIZACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-molq2bbm-p6z0x3fsu</odePageId>
+      <odeBlockId>block-1777478679550-b8h3ldepz</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-molq2bbm-p6z0x3fsu</odePageId>
+          <odeBlockId>block-1777478679550-b8h3ldepz</odeBlockId>
+          <odeIdeviceId>idevice-1777478679548-fainsz93k</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 500px;"><img src="{{context_path}}/content/resources/línea temporal SA.png" title="INFOGRAFÍA TEMPORALIZACIÓN SA" width="500" height="1261" alt="Infografía sobre la temporalización de nuestra SA" style="border-style: ridge;" />
+<figcaption class="figcaption"><span class="title"><em>Infografía creada con Canva - temporalización SA - Agencia de Viajes al Pasado</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-NC</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p>En la SA propuesta se establece la siguiente temporalización que ha de ser flexible y adaptable a los ritmos de la clase, siempre atendiendo los principios DUA y de Atención a la Diversidad: </p>
+<p><strong>Sesión 1 (El Lanzamiento): </strong>Presentación del reto y formación de equipos en gran grupo, utilizando Mentimeter para recoger ideas previas en la Pizarra Digital.</p>
+<p><strong>Sesiones 2 y 3 (Investigación):</strong> Trabajo en equipos para la búsqueda y curación de información en la biblioteca o aula, empleando Symbaloo o Padlet.</p>
+<p><strong>Sesión 4 (Ética Digital):</strong> Selección de imágenes con licencias Creative Commons en repositorios como Pixabay y organización en carpetas compartidas de Google Drive.</p>
+<p><strong>Sesiones 5 y 6 (Taller de Diseño):</strong> Creación del producto final (tríptico publicitario) de forma colaborativa mediante Canva con cuentas corporativas.</p>
+<p><strong>Sesión 7 (Feria de Turismo):</strong> Exposición oral de los itinerarios históricos al gran grupo, utilizando el proyector y la PDI como apoyo.</p>
+<p><strong>Sesión 8 (Reflexión): </strong>Evaluación individual final para reflexionar sobre el aprendizaje y la competencia digital mediante Google Forms.</p>
+<figure class="exe-figure position-center" style="width: 600px;"><br /></figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777478679548-fainsz93k","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 500px;\"><img src=\"{{context_path}}/content/resources/línea temporal SA.png\" title=\"INFOGRAFÍA TEMPORALIZACIÓN SA\" width=\"500\" height=\"1261\" alt=\"Infografía sobre la temporalización de nuestra SA\" style=\"border-style: ridge;\" />\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Infografía creada con Canva - temporalización SA - Agencia de Viajes al Pasado</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-NC</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p>En la SA propuesta se establece la siguiente temporalización que ha de ser flexible y adaptable a los ritmos de la clase, siempre atendiendo los principios DUA y de Atención a la Diversidad: </p>\n<p><strong>Sesión 1 (El Lanzamiento): </strong>Presentación del reto y formación de equipos en gran grupo, utilizando Mentimeter para recoger ideas previas en la Pizarra Digital.</p>\n<p><strong>Sesiones 2 y 3 (Investigación):</strong> Trabajo en equipos para la búsqueda y curación de información en la biblioteca o aula, empleando Symbaloo o Padlet.</p>\n<p><strong>Sesión 4 (Ética Digital):</strong> Selección de imágenes con licencias Creative Commons en repositorios como Pixabay y organización en carpetas compartidas de Google Drive.</p>\n<p><strong>Sesiones 5 y 6 (Taller de Diseño):</strong> Creación del producto final (tríptico publicitario) de forma colaborativa mediante Canva con cuentas corporativas.</p>\n<p><strong>Sesión 7 (Feria de Turismo):</strong> Exposición oral de los itinerarios históricos al gran grupo, utilizando el proyector y la PDI como apoyo.</p>\n<p><strong>Sesión 8 (Reflexión): </strong>Evaluación individual final para reflexionar sobre el aprendizaje y la competencia digital mediante Google Forms.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 600px;\"><br /></figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-molq2bbm-zhk1koiyk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CURACIÓN DE CONTENIDOS</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CURACIÓN DE CONTENIDOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CURACIÓN DE CONTENIDOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-molq2bbm-zhk1koiyk</odePageId>
+      <odeBlockId>block-1777487978197-w5kpoqrm5</odeBlockId>
+      <blockName>PADLET</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-molq2bbm-zhk1koiyk</odePageId>
+          <odeBlockId>block-1777487978197-w5kpoqrm5</odeBlockId>
+          <odeIdeviceId>idevice-1777487978194-sgcn4rnpv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el diseño de mi Situación de Aprendizaje (SA) "Agencia de Viajes en el Tiempo", la selección de Padlet como herramienta central para las sesiones de investigación (Sesiones 2 y 3) responde a objetivos estratégicos de alfabetización mediática y trabajo colaborativo:</p>
+<p>1. Fomento de la Curación Crítica (Área 1.4 MRCDD)<br />A diferencia de una simple búsqueda de información, Padlet permite que el alumnado actúe como "curador". No solo encuentran fuentes, sino que deben seleccionar, categorizar y sintetizar los recursos encontrados. Al ser un muro visual, facilita la comparación de fuentes en tiempo real, ayudando a detectar duplicidades o información poco fiable.</p>
+<p>2. Entorno Cooperativo y Sincrónico<br />Padlet ofrece un espacio de trabajo compartido donde los equipos pueden ver el progreso de sus compañeros. Esto fomenta el aprendizaje entre pares y permite al docente supervisar la evolución de la investigación de manera global, interviniendo solo cuando se detectan sesgos o dificultades técnicas.</p>
+<p>3. Flexibilidad y Accesibilidad (DUA)<br />La herramienta permite integrar múltiples formatos (enlaces, vídeos, imágenes, documentos y notas de voz) en un solo panel. Esta multimodalidad es clave para atender a la diversidad del aula, permitiendo que cada alumno contribuya según sus fortalezas y que el producto final sea enriquecedor y visualmente estructurado.</p>
+<p>4. Organización Visual y Metacognición<br />La disposición en columnas o lienzos ayuda a estructurar el pensamiento. Al final de la fase de investigación, el alumnado dispone de un "banco de recursos" organizado que facilita la transición hacia la fase de diseño (Canva), demostrando una continuidad lógica en el flujo de trabajo digital.</p>
+<p>Conclusión:<br />El uso de Padlet no es meramente instrumental; es una decisión didáctica para que el alumnado desarrolle una gestión de la información ética, organizada y colaborativa.</p>
+<p><br /></p>
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/as805hhv5az1bh8c" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write"></iframe></p>
+<div style="display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;"><a href="https://padlet.com?ref=embed" style="display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;" target="_blank" rel="noopener"><span aria-hidden="" style="color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;">Made with</span><img src="https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png" height="12" style="padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;" alt="Hecho con Padlet" /></a></div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777487978194-sgcn4rnpv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el diseño de mi Situación de Aprendizaje (SA) \"Agencia de Viajes en el Tiempo\", la selección de Padlet como herramienta central para las sesiones de investigación (Sesiones 2 y 3) responde a objetivos estratégicos de alfabetización mediática y trabajo colaborativo:</p>\n<p>1. Fomento de la Curación Crítica (Área 1.4 MRCDD)<br />A diferencia de una simple búsqueda de información, Padlet permite que el alumnado actúe como \"curador\". No solo encuentran fuentes, sino que deben seleccionar, categorizar y sintetizar los recursos encontrados. Al ser un muro visual, facilita la comparación de fuentes en tiempo real, ayudando a detectar duplicidades o información poco fiable.</p>\n<p>2. Entorno Cooperativo y Sincrónico<br />Padlet ofrece un espacio de trabajo compartido donde los equipos pueden ver el progreso de sus compañeros. Esto fomenta el aprendizaje entre pares y permite al docente supervisar la evolución de la investigación de manera global, interviniendo solo cuando se detectan sesgos o dificultades técnicas.</p>\n<p>3. Flexibilidad y Accesibilidad (DUA)<br />La herramienta permite integrar múltiples formatos (enlaces, vídeos, imágenes, documentos y notas de voz) en un solo panel. Esta multimodalidad es clave para atender a la diversidad del aula, permitiendo que cada alumno contribuya según sus fortalezas y que el producto final sea enriquecedor y visualmente estructurado.</p>\n<p>4. Organización Visual y Metacognición<br />La disposición en columnas o lienzos ayuda a estructurar el pensamiento. Al final de la fase de investigación, el alumnado dispone de un \"banco de recursos\" organizado que facilita la transición hacia la fase de diseño (Canva), demostrando una continuidad lógica en el flujo de trabajo digital.</p>\n<p>Conclusión:<br />El uso de Padlet no es meramente instrumental; es una decisión didáctica para que el alumnado desarrolle una gestión de la información ética, organizada y colaborativa.</p>\n<p><br /></p>\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/as805hhv5az1bh8c\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\"></iframe></p>\n<div style=\"display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;\"><a href=\"https://padlet.com?ref=embed\" style=\"display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;\" target=\"_blank\" rel=\"noopener\"><span aria-hidden=\"\" style=\"color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;\">Made with</span><img src=\"https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png\" height=\"12\" style=\"padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;\" alt=\"Hecho con Padlet\" /></a></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-molq2bbm-zhk1koiyk</odePageId>
+      <odeBlockId>block-1777547648849-2n1p1oybd</odeBlockId>
+      <blockName>SYMBALOO</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-molq2bbm-zhk1koiyk</odePageId>
+          <odeBlockId>block-1777547648849-2n1p1oybd</odeBlockId>
+          <odeIdeviceId>idevice-1777547648847-3yhr1dese</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Mediante Symbaloo realizaremos una curación de contenidos seleccionando aquellas fuentes que los grupos de alumnos usarán para la realización de sus trípticos. Se presentan varios sitios web que informan sobre cómo se usa canva y también se ofrece una serie de recursos históricos sobre los pueblos romanos y prerromanos. </p>
+<p><a href="https://www.symbaloo.com/mix/triptico-agencia-viajes">https://www.symbaloo.com/mix/triptico-agencia-viajes</a></p>
+<p></p>
+<p><br /></p>
+<figure class="exe-figure position-center" style="width: 1707px;"><img src="{{context_path}}/content/resources/ejemplo symbaloo.png" title="SYMBALOO" width="1707" height="1055" style="border-style: ridge;" alt="ejemplo curación de contenidos - symbaloo" />
+<figcaption class="figcaption"><span class="title"><em>captura de pantalla Symbaloo - curación de contenidos</em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-NC</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777547648847-3yhr1dese","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Mediante Symbaloo realizaremos una curación de contenidos seleccionando aquellas fuentes que los grupos de alumnos usarán para la realización de sus trípticos. Se presentan varios sitios web que informan sobre cómo se usa canva y también se ofrece una serie de recursos históricos sobre los pueblos romanos y prerromanos. </p>\n<p><a href=\"https://www.symbaloo.com/mix/triptico-agencia-viajes\">https://www.symbaloo.com/mix/triptico-agencia-viajes</a></p>\n<p></p>\n<p><br /></p>\n<figure class=\"exe-figure position-center\" style=\"width: 1707px;\"><img src=\"{{context_path}}/content/resources/ejemplo symbaloo.png\" title=\"SYMBALOO\" width=\"1707\" height=\"1055\" style=\"border-style: ridge;\" alt=\"ejemplo curación de contenidos - symbaloo\" />\n<figcaption class=\"figcaption\"><span class=\"title\"><em>captura de pantalla Symbaloo - curación de contenidos</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-NC</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-molq2bbn-j75yuhp9l</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRODUCTO FINAL</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-molq2bbn-j75yuhp9l</odePageId>
+      <odeBlockId>block-1777549142202-sy9n6iq5q</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-molq2bbn-j75yuhp9l</odePageId>
+          <odeBlockId>block-1777549142202-sy9n6iq5q</odeBlockId>
+          <odeIdeviceId>idevice-1777549142200-jjpqrbo35</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para que el alumnado alcance con éxito el objetivo de la Agencia de Viajes Cronos, seguiremos esta secuencia lógica basada en el andamiaje digital:  </p>
+<p><strong>1. Fase de Activación y Curación (Uso de Symbaloo)Investigación Guiada: </strong>El alumnado no buscará información libremente en internet para evitar la saturación; utilizarán exclusivamente el panel de Symbaloo diseñado en la Tarea 5.1.  Selección de Fuentes: Aprenderán a filtrar la información relevante sobre su civilización asignada, guardando los datos clave en un documento compartido.  </p>
+<p><strong>2. Taller de Ética y Derechos Digitales Propiedad Intelectual:</strong> Antes de abrir Canva, dedicaremos una sesión a la Tarea 2.3 sobre protección de datos y garantías de derechos digitales.  Búsqueda de Imágenes: Los alumnos utilizarán bancos de imágenes libres de derechos (como Pixabay o los recursos gratuitos de Canva) para asegurar que su tríptico cumple con las licencias Creative Commons.  </p>
+<p><strong>3. Diseño del Producto en Canva (Andamiaje Digital) Uso de Plantillas: </strong>Para atender a la diversidad (DUA), proporcionaré una plantilla base en Canva (Tarea 4.1) que el alumnado podrá personalizar según su nivel de competencia digital.  Integración Multimedia: Los equipos deberán insertar elementos visuales, textos descriptivos y, opcionalmente, códigos QR que enlacen a contenidos adicionales investigados en la fase de curación.  </p>
+<p><strong>4. Seguimiento y Evaluación Formativa (Rúbrica y Forms)Evaluación Formadora: </strong>Durante el proceso de diseño, los alumnos consultarán la Rúbrica de Evaluación (Tarea 8.1) insertada en este eXeLearning para autoevaluar su progreso.  Reflexión Final: Una vez finalizado el tríptico, cada alumno completará de forma individual el Cuestionario de Google Forms (Tarea 8.1) para reflexionar sobre su aprendizaje y el uso de las herramientas digitales.  </p>
+<p><strong>5. Difusión y Comunicación</strong></p>
+<figure class="exe-figure position-center" style="width: 1536px;"><img src="{{context_path}}/content/resources/ejemplo trítpico agencia de viajes.png" title="ejemplo tríptico agencia de viajes" width="1536" height="1024" alt="tríptico producto final SA" />
+<figcaption class="figcaption"><span class="title"><em>Tríptico elaborado con IA (chatgpt) que muestra el resultado de nuestro producto </em></span> <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-NC</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p><strong>Publicación:</strong> Los trípticos finales se exportarán en formato PDF o se compartirán mediante enlace público para ser expuestos en la "Feria de Turismo Histórico" del aula.  Presentación Digital: Se utilizará la PDI del centro para que cada agencia presente su destino, fomentando la competencia comunicativa y digital.  </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777549142200-jjpqrbo35","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para que el alumnado alcance con éxito el objetivo de la Agencia de Viajes Cronos, seguiremos esta secuencia lógica basada en el andamiaje digital:  </p>\n<p><strong>1. Fase de Activación y Curación (Uso de Symbaloo)Investigación Guiada: </strong>El alumnado no buscará información libremente en internet para evitar la saturación; utilizarán exclusivamente el panel de Symbaloo diseñado en la Tarea 5.1.  Selección de Fuentes: Aprenderán a filtrar la información relevante sobre su civilización asignada, guardando los datos clave en un documento compartido.  </p>\n<p><strong>2. Taller de Ética y Derechos Digitales Propiedad Intelectual:</strong> Antes de abrir Canva, dedicaremos una sesión a la Tarea 2.3 sobre protección de datos y garantías de derechos digitales.  Búsqueda de Imágenes: Los alumnos utilizarán bancos de imágenes libres de derechos (como Pixabay o los recursos gratuitos de Canva) para asegurar que su tríptico cumple con las licencias Creative Commons.  </p>\n<p><strong>3. Diseño del Producto en Canva (Andamiaje Digital) Uso de Plantillas: </strong>Para atender a la diversidad (DUA), proporcionaré una plantilla base en Canva (Tarea 4.1) que el alumnado podrá personalizar según su nivel de competencia digital.  Integración Multimedia: Los equipos deberán insertar elementos visuales, textos descriptivos y, opcionalmente, códigos QR que enlacen a contenidos adicionales investigados en la fase de curación.  </p>\n<p><strong>4. Seguimiento y Evaluación Formativa (Rúbrica y Forms)Evaluación Formadora: </strong>Durante el proceso de diseño, los alumnos consultarán la Rúbrica de Evaluación (Tarea 8.1) insertada en este eXeLearning para autoevaluar su progreso.  Reflexión Final: Una vez finalizado el tríptico, cada alumno completará de forma individual el Cuestionario de Google Forms (Tarea 8.1) para reflexionar sobre su aprendizaje y el uso de las herramientas digitales.  </p>\n<p><strong>5. Difusión y Comunicación</strong></p>\n<figure class=\"exe-figure position-center\" style=\"width: 1536px;\"><img src=\"{{context_path}}/content/resources/ejemplo trítpico agencia de viajes.png\" title=\"ejemplo tríptico agencia de viajes\" width=\"1536\" height=\"1024\" alt=\"tríptico producto final SA\" />\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Tríptico elaborado con IA (chatgpt) que muestra el resultado de nuestro producto </em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-NC</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p><strong>Publicación:</strong> Los trípticos finales se exportarán en formato PDF o se compartirán mediante enlace público para ser expuestos en la \"Feria de Turismo Histórico\" del aula.  Presentación Digital: Se utilizará la PDI del centro para que cada agencia presente su destino, fomentando la competencia comunicativa y digital.  </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777568130694-n2t4z6xy8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>EVALUACIÓN</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EVALUACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777568130694-n2t4z6xy8</odePageId>
+      <odeBlockId>block-1777568137255-2wfq4rt6s</odeBlockId>
+      <blockName>INSTRUMENTOS DE EVALUACIÓN</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777568130694-n2t4z6xy8</odePageId>
+          <odeBlockId>block-1777568137255-2wfq4rt6s</odeBlockId>
+          <odeIdeviceId>idevice-1777568137251-uc1vsdxgn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Para esta Situación de Aprendizaje (SA), se han diseñado dos instrumentos de evaluación complementarios que permiten recoger datos tanto del producto final como del proceso de aprendizaje y el desarrollo de la competencia digital: una rúbrica elaborada por la profesora con la que se evaluará el rigor histórico, la competencia digital, la ética digital y el trabajo cooperativo; y un formulario de Google Forms con el que los alumnos se autoevaluarán y resaltarán los aspectos en los que han presentado más dificultad. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777568137251-uc1vsdxgn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Para esta Situación de Aprendizaje (SA), se han diseñado dos instrumentos de evaluación complementarios que permiten recoger datos tanto del producto final como del proceso de aprendizaje y el desarrollo de la competencia digital: una rúbrica elaborada por la profesora con la que se evaluará el rigor histórico, la competencia digital, la ética digital y el trabajo cooperativo; y un formulario de Google Forms con el que los alumnos se autoevaluarán y resaltarán los aspectos en los que han presentado más dificultad. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777568402251-9b9hooiy3</odePageId>
+  <odeParentPageId>page-1777568130694-n2t4z6xy8</odeParentPageId>
+  <pageName>RÚBRICA</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>RÚBRICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>RÚBRICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>RÚBRICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777568402251-9b9hooiy3</odePageId>
+      <odeBlockId>block-1777568409838-tbh93w5gb</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777568402251-9b9hooiy3</odePageId>
+          <odeBlockId>block-1777568409838-tbh93w5gb</odeBlockId>
+          <odeIdeviceId>idevice-1777568409835-hpweooy4k</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br />Este instrumento se utilizará para evaluar la tarea principal. Se compartirá con el alumnado al inicio del proyecto para que conozcan los criterios de éxito (evaluación formadora).<br /></p>
+<figure class="exe-figure position-center" style="width: 891px;">
+<div class="figcaption header"><strong>Rúbrica de creación propia para evaluar la SA - Agencia de Viajes al Pasado</strong></div>
+<img src="{{context_path}}/content/resources/RÚBRICA EVALUACIÓN SA TRÍPTICO.png" title="RÚBRICA SITUACIÓN DE APRENDIZAJE - AGENCIA DE VIAJES AL PASADO" width="891" height="700" style="border-style: ridge;" alt="RÚBRICA DE LA SA" />
+<figcaption class="figcaption"><span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-NC</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777568409835-hpweooy4k","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br />Este instrumento se utilizará para evaluar la tarea principal. Se compartirá con el alumnado al inicio del proyecto para que conozcan los criterios de éxito (evaluación formadora).<br /></p>\n<figure class=\"exe-figure position-center\" style=\"width: 891px;\">\n<div class=\"figcaption header\"><strong>Rúbrica de creación propia para evaluar la SA - Agencia de Viajes al Pasado</strong></div>\n<img src=\"{{context_path}}/content/resources/RÚBRICA EVALUACIÓN SA TRÍPTICO.png\" title=\"RÚBRICA SITUACIÓN DE APRENDIZAJE - AGENCIA DE VIAJES AL PASADO\" width=\"891\" height=\"700\" style=\"border-style: ridge;\" alt=\"RÚBRICA DE LA SA\" />\n<figcaption class=\"figcaption\"><span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-NC</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777568783326-ovs4wl6pe</odePageId>
+  <odeParentPageId>page-1777568130694-n2t4z6xy8</odeParentPageId>
+  <pageName>CUESTIONARIO AUTOEVALUACIÓN</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CUESTIONARIO AUTOEVALUACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777568783326-ovs4wl6pe</odePageId>
+      <odeBlockId>block-1777568797493-hdlh95vee</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777568783326-ovs4wl6pe</odePageId>
+          <odeBlockId>block-1777568797493-hdlh95vee</odeBlockId>
+          <odeIdeviceId>idevice-1777568797491-6sd6os69p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este instrumento se pasará individualmente al finalizar la SA para obtener datos cualitativos sobre el proceso. Al finalizar el cuestionario, realizaremos una valoración de las variables que se han podido presentar a lo largo del trabajo: </p>
+<p>• <strong>Gestión de variables:</strong> Si los datos muestran que un alto porcentaje de alumnos marcó dificultad alta en el uso de Canva, la variable "dominio técnico" se tratará en la siguiente unidad dedicando más tiempo al "andamiaje" (plantillas <br />más sencillas). <br /><strong>• Feedback</strong>: Los resultados se analizarán en gran grupo la sesión siguiente. Se darán sugerencias de mejora personalizadas a través de los comentarios privados de Moodle Centros o Google Classroom. <br /><strong>• Más allá de la nota:</strong> Estos datos sirven para mejorar mi propia práctica docente y ajustar la temporalización de futuras tareas digitales. </p>
+<p><br /></p>
+<p><a href="https://docs.google.com/forms/d/e/1FAIpQLSf_CwkkHjhZBbe23B8veE1N17Ot6Q_qhjCIJXftfmaFulXx_Q/viewform?usp=publish-editor">https://docs.google.com/forms/d/e/1FAIpQLSf_CwkkHjhZBbe23B8veE1N17Ot6Q_qhjCIJXftfmaFulXx_Q/viewform?usp=publish-editor</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777568797491-6sd6os69p","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este instrumento se pasará individualmente al finalizar la SA para obtener datos cualitativos sobre el proceso. Al finalizar el cuestionario, realizaremos una valoración de las variables que se han podido presentar a lo largo del trabajo: </p>\n<p>• <strong>Gestión de variables:</strong> Si los datos muestran que un alto porcentaje de alumnos marcó dificultad alta en el uso de Canva, la variable \"dominio técnico\" se tratará en la siguiente unidad dedicando más tiempo al \"andamiaje\" (plantillas <br />más sencillas). <br /><strong>• Feedback</strong>: Los resultados se analizarán en gran grupo la sesión siguiente. Se darán sugerencias de mejora personalizadas a través de los comentarios privados de Moodle Centros o Google Classroom. <br /><strong>• Más allá de la nota:</strong> Estos datos sirven para mejorar mi propia práctica docente y ajustar la temporalización de futuras tareas digitales. </p>\n<p><br /></p>\n<p><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSf_CwkkHjhZBbe23B8veE1N17Ot6Q_qhjCIJXftfmaFulXx_Q/viewform?usp=publish-editor\">https://docs.google.com/forms/d/e/1FAIpQLSf_CwkkHjhZBbe23B8veE1N17Ot6Q_qhjCIJXftfmaFulXx_Q/viewform?usp=publish-editor</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777569093313-q7ztjwejt</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRÉDITOS Y AUTORÍA</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS Y AUTORÍA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>CRÉDITOS Y AUTORÍA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777569093313-q7ztjwejt</odePageId>
+      <odeBlockId>block-1777569249471-i2wvzsj4s</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777569093313-q7ztjwejt</odePageId>
+          <odeBlockId>block-1777569249471-i2wvzsj4s</odeBlockId>
+          <odeIdeviceId>idevice-1777569249469-ps5xh5ew7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta página certifica la autoría del recurso y garantiza su carácter como Recurso Educativo Abierto (REA), permitiendo que otros docentes puedan consultar, descargar y adaptar esta Situación de Aprendizaje.  </p>
+<p><strong>Datos del Autoría: </strong> Ana Isabel Morón López.  </p>
+<p><strong>Perfil: </strong>Docente de Educación Secundaria.  </p>
+<p><strong>Fecha de creación:</strong> Abril de 2026].  </p>
+<p><strong>Contexto: </strong>Producto Final del Curso de Competencia Digital Docente - Nivel B2. </p>
+<p><strong>Licencia de Uso: </strong>Este recurso se publica bajo una licencia Creative Commons Reconocimiento-No Comercial-Compartir Igual 4.0 <em>(CC BY-NC-SA)</em>.  Usted es libre de: Compartir, copiar y redistribuir el material en cualquier medio o formato, así como adaptar y transformar el material.  Bajo las siguientes condiciones: Debe dar crédito de manera adecuada, no puede hacer uso comercial del material y debe distribuir sus contribuciones bajo la misma licencia que el original.</p>
+<p><strong>Herramientas utilizadas para la creación de esta SA: </strong>se han empleado las siguientes aplicaciones digitales, cumpliendo con los estándares de interoperabilidad y accesibilidad exigidos:  </p>
+<ul>
+<li><strong>eXeLearning 3:</strong> Como editor de contenidos y estructura del proyecto.  </li>
+<li><strong>Canva para Educación</strong>: Para el diseño del producto final y la línea temporal.  </li>
+<li><strong>Symbaloo:</strong> Para la curación de contenidos y fuentes de investigación.  </li>
+<li><strong>Google Forms:</strong> Para el diseño del instrumento de evaluación final.  </li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777569249469-ps5xh5ew7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta página certifica la autoría del recurso y garantiza su carácter como Recurso Educativo Abierto (REA), permitiendo que otros docentes puedan consultar, descargar y adaptar esta Situación de Aprendizaje.  </p>\n<p><strong>Datos del Autoría: </strong> Ana Isabel Morón López.  </p>\n<p><strong>Perfil: </strong>Docente de Educación Secundaria.  </p>\n<p><strong>Fecha de creación:</strong> Abril de 2026].  </p>\n<p><strong>Contexto: </strong>Producto Final del Curso de Competencia Digital Docente - Nivel B2. </p>\n<p><strong>Licencia de Uso: </strong>Este recurso se publica bajo una licencia Creative Commons Reconocimiento-No Comercial-Compartir Igual 4.0 <em>(CC BY-NC-SA)</em>.  Usted es libre de: Compartir, copiar y redistribuir el material en cualquier medio o formato, así como adaptar y transformar el material.  Bajo las siguientes condiciones: Debe dar crédito de manera adecuada, no puede hacer uso comercial del material y debe distribuir sus contribuciones bajo la misma licencia que el original.</p>\n<p><strong>Herramientas utilizadas para la creación de esta SA: </strong>se han empleado las siguientes aplicaciones digitales, cumpliendo con los estándares de interoperabilidad y accesibilidad exigidos:  </p>\n<ul>\n<li><strong>eXeLearning 3:</strong> Como editor de contenidos y estructura del proyecto.  </li>\n<li><strong>Canva para Educación</strong>: Para el diseño del producto final y la línea temporal.  </li>\n<li><strong>Symbaloo:</strong> Para la curación de contenidos y fuentes de investigación.  </li>\n<li><strong>Google Forms:</strong> Para el diseño del instrumento de evaluación final.  </li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1777569093313-q7ztjwejt</odePageId>
+      <odeBlockId>block-1777569538749-98l3va0xe</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777569093313-q7ztjwejt</odePageId>
+          <odeBlockId>block-1777569538749-98l3va0xe</odeBlockId>
+          <odeIdeviceId>idevice-1777569538746-2g7t93lm5</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">SITUACIÓN DE APRENDIZAJE - AGENCIA DE VIAJES&nbsp;AL PASADO</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">El alumnado asumirá el rol de agentes de viajes especializados en "turismo histórico". Su misión es diseñar un tríptico digital publicitario que promocione un viaje a Hispania. Para ello, deberán investigar el patrimonio, la sociedad, la economía y la arquitectura de estos periodos, sintetizando la información en un producto atractivo, riguroso y que respete los derechos de autor. El proyecto culmina con una "Feria de Turismo" donde expondrán sus productos usando la Pizarra Digital.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">ANA ISABEL MORÓN LÓPEZ</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - non commercial - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
